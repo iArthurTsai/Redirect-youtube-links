@@ -1,106 +1,106 @@
 [
     {
-        "url": "https://pipedapi.dedyn.io",
-        "type": "piped",
-        "score": 100,
-        "latency": "403ms",
-        "cors": true,
-        "last_updated": "2026-12-18 16:36:59"
-    },
-    {
         "url": "https://invidious.darkness.services",
         "type": "invidious",
         "score": 85,
-        "latency": "515ms",
+        "latency": "578ms",
         "cors": true,
-        "last_updated": "2026-12-18 16:36:44"
+        "last_updated": "2026-12-18 20:56:09"
+    },
+    {
+        "url": "https://echostreamz.com",
+        "type": "invidious",
+        "score": 85,
+        "latency": "1159ms",
+        "cors": true,
+        "last_updated": "2026-12-18 20:56:20"
     },
     {
         "url": "https://api.piped.private.coffee",
         "type": "piped",
         "score": 85,
-        "latency": "999ms",
+        "latency": "990ms",
         "cors": true,
-        "last_updated": "2026-12-18 16:36:58"
+        "last_updated": "2026-12-18 20:56:21"
     },
     {
-        "url": "https://echostreamz.com",
-        "type": "invidious",
-        "score": 70,
-        "latency": "1613ms",
+        "url": "https://pipedapi.dedyn.io",
+        "type": "piped",
+        "score": 85,
+        "latency": "1427ms",
         "cors": true,
-        "last_updated": "2026-12-18 16:36:57"
+        "last_updated": "2026-12-18 20:56:23"
     },
     {
         "url": "https://inv.nadeko.net",
         "type": "invidious",
         "score": 30,
-        "latency": "406ms",
+        "latency": "400ms",
         "cors": false,
-        "last_updated": "2026-12-18 16:36:35"
+        "last_updated": "2026-12-18 20:56:00"
     },
     {
         "url": "https://invidious.reallyaweso.me",
         "type": "invidious",
         "score": 30,
-        "latency": "421ms",
+        "latency": "346ms",
         "cors": false,
-        "last_updated": "2026-12-18 16:36:42"
+        "last_updated": "2026-12-18 20:56:07"
     },
     {
         "url": "https://invidious.nerdvpn.de",
         "type": "invidious",
         "score": 30,
-        "latency": "394ms",
+        "latency": "409ms",
         "cors": false,
-        "last_updated": "2026-12-18 16:36:44"
+        "last_updated": "2026-12-18 20:56:08"
     },
     {
         "url": "https://yewtu.be",
         "type": "invidious",
         "score": 30,
-        "latency": "348ms",
+        "latency": "270ms",
         "cors": false,
-        "last_updated": "2026-12-18 16:36:44"
+        "last_updated": "2026-12-18 20:56:08"
+    },
+    {
+        "url": "https://pipedapi.kavin.rocks",
+        "type": "piped",
+        "score": 30,
+        "latency": "167ms",
+        "cors": false,
+        "last_updated": "2026-12-18 20:56:21"
     },
     {
         "url": "https://pipedapi.wireway.ch",
         "type": "piped",
         "score": 30,
-        "latency": "425ms",
+        "latency": "420ms",
         "cors": false,
-        "last_updated": "2026-12-18 16:36:59"
+        "last_updated": "2026-12-18 20:56:22"
     },
     {
         "url": "https://invidious.tiekoetter.com",
         "type": "invidious",
         "score": 15,
-        "latency": "527ms",
+        "latency": "577ms",
         "cors": false,
-        "last_updated": "2026-12-18 16:36:42"
+        "last_updated": "2026-12-18 20:56:06"
     },
     {
         "url": "https://yt.omada.cafe",
         "type": "invidious",
         "score": 15,
-        "latency": "916ms",
+        "latency": "674ms",
         "cors": false,
-        "last_updated": "2026-12-18 16:36:43"
+        "last_updated": "2026-12-18 20:56:07"
     },
     {
         "url": "https://invidious.materialio.us",
         "type": "invidious",
         "score": 15,
-        "latency": "556ms",
+        "latency": "547ms",
         "cors": false,
-        "last_updated": "2026-12-18 16:36:55"
-    },
-    {
-        "url": "https://pipedapi.kavin.rocks",
-        "type": "piped",
-        "score": 15,
-        "latency": "500ms",
-        "cors": false,
-        "last_updated": "2026-12-18 16:36:57"
+        "last_updated": "2026-12-18 20:56:19"
     }
 ]
