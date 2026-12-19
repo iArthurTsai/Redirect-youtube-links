@@ -3,104 +3,104 @@
         "url": "https://invidious.darkness.services",
         "type": "invidious",
         "score": 85,
-        "latency": "736ms",
+        "latency": "962ms",
         "cors": true,
-        "last_updated": "2026-12-19 00:07:47"
+        "last_updated": "2026-12-19 05:35:35"
+    },
+    {
+        "url": "https://echostreamz.com",
+        "type": "invidious",
+        "score": 85,
+        "latency": "1270ms",
+        "cors": true,
+        "last_updated": "2026-12-19 05:35:47"
     },
     {
         "url": "https://api.piped.private.coffee",
         "type": "piped",
-        "score": 85,
-        "latency": "1385ms",
+        "score": 70,
+        "latency": "1733ms",
         "cors": true,
-        "last_updated": "2026-12-19 00:07:59"
-    },
-    {
-        "url": "https://pipedapi.dedyn.io",
-        "type": "piped",
-        "score": 85,
-        "latency": "1296ms",
-        "cors": true,
-        "last_updated": "2026-12-19 00:08:01"
-    },
-    {
-        "url": "https://inv.nadeko.net",
-        "type": "invidious",
-        "score": 30,
-        "latency": "477ms",
-        "cors": false,
-        "last_updated": "2026-12-19 00:07:37"
-    },
-    {
-        "url": "https://inv.vern.cc",
-        "type": "invidious",
-        "score": 30,
-        "latency": "330ms",
-        "cors": false,
-        "last_updated": "2026-12-19 00:07:37"
+        "last_updated": "2026-12-19 05:35:48"
     },
     {
         "url": "https://invidious.reallyaweso.me",
         "type": "invidious",
         "score": 30,
-        "latency": "466ms",
+        "latency": "490ms",
         "cors": false,
-        "last_updated": "2026-12-19 00:07:43"
+        "last_updated": "2026-12-19 05:35:22"
     },
     {
-        "url": "https://invidious.nerdvpn.de",
+        "url": "https://yewtu.be",
         "type": "invidious",
         "score": 30,
-        "latency": "387ms",
+        "latency": "472ms",
         "cors": false,
-        "last_updated": "2026-12-19 00:07:45"
+        "last_updated": "2026-12-19 05:35:34"
     },
     {
         "url": "https://invidious.materialio.us",
         "type": "invidious",
         "score": 30,
-        "latency": "445ms",
+        "latency": "493ms",
         "cors": false,
-        "last_updated": "2026-12-19 00:07:57"
+        "last_updated": "2026-12-19 05:35:45"
     },
     {
         "url": "https://pipedapi.kavin.rocks",
         "type": "piped",
         "score": 30,
-        "latency": "292ms",
+        "latency": "159ms",
         "cors": false,
-        "last_updated": "2026-12-19 00:07:58"
+        "last_updated": "2026-12-19 05:35:47"
+    },
+    {
+        "url": "https://inv.nadeko.net",
+        "type": "invidious",
+        "score": 15,
+        "latency": "570ms",
+        "cors": false,
+        "last_updated": "2026-12-19 05:35:19"
+    },
+    {
+        "url": "https://inv.vern.cc",
+        "type": "invidious",
+        "score": 15,
+        "latency": "770ms",
+        "cors": false,
+        "last_updated": "2026-12-19 05:35:20"
+    },
+    {
+        "url": "https://yt.vern.cc",
+        "type": "invidious",
+        "score": 15,
+        "latency": "1083ms",
+        "cors": false,
+        "last_updated": "2026-12-19 05:35:21"
     },
     {
         "url": "https://invidious.tiekoetter.com",
         "type": "invidious",
         "score": 15,
-        "latency": "903ms",
+        "latency": "703ms",
         "cors": false,
-        "last_updated": "2026-12-19 00:07:42"
+        "last_updated": "2026-12-19 05:35:22"
     },
     {
-        "url": "https://yewtu.be",
+        "url": "https://yt.omada.cafe",
         "type": "invidious",
         "score": 15,
-        "latency": "631ms",
+        "latency": "1030ms",
         "cors": false,
-        "last_updated": "2026-12-19 00:07:46"
-    },
-    {
-        "url": "https://echostreamz.com",
-        "type": "invidious",
-        "score": 15,
-        "latency": "580ms",
-        "cors": false,
-        "last_updated": "2026-12-19 00:07:58"
+        "last_updated": "2026-12-19 05:35:23"
     },
     {
         "url": "https://pipedapi.wireway.ch",
         "type": "piped",
         "score": 15,
-        "latency": "662ms",
+        "latency": "651ms",
         "cors": false,
-        "last_updated": "2026-12-19 00:08:00"
+        "last_updated": "2026-12-19 05:35:49"
     }
 ]
